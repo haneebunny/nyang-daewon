@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "도와줘요, 냥대원!",
+  "short_name": "냥대원",
+  "description": "골목 길냥이를 구하고, 보호소를 키우고, 새 가족을 찾아 주는 힐링 게임",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#3a3532",
+  "theme_color": "#ff7e54",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/shot-1.png", "sizes": "636x1048", "type": "image/png", "form_factor": "narrow", "label": "첫 화면" },
+    { "src": "screenshots/shot-3.png", "sizes": "636x1048", "type": "image/png", "form_factor": "narrow", "label": "입양 보내기" },
+    { "src": "screenshots/shot-5.png", "sizes": "636x1048", "type": "image/png", "form_factor": "narrow", "label": "보호소 마당" },
+    { "src": "screenshots/wide.png", "sizes": "1504x741", "type": "image/png", "form_factor": "wide", "label": "게임 화면 모음" }
+  ]
+}
